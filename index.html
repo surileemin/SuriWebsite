@@ -4,158 +4,196 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Suri | HR × 营销跨界专家</title>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:       '#1e3a5f',
+            'navy-dark':'#162d4a',
+            sand:       '#f5f0e8',
+            'sand-lt':  '#faf7f2',
+            'sand-dk':  '#ede4d3',
+            gold:       '#c49a4a',
+            'gold-lt':  '#d4b86a',
+          }
+        }
+      }
+    }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-    body { font-family: 'Inter', 'Microsoft YaHei', sans-serif; }
-    .nav-link.active { color: #2563eb; border-bottom: 2px solid #2563eb; }
-    html { scroll-behavior: smooth; }
+    body        { font-family: 'Inter', 'Microsoft YaHei', sans-serif; }
+    .serif      { font-family: 'Playfair Display', Georgia, serif; }
+    .nav-link.active { color: #c49a4a; border-bottom: 2px solid #c49a4a; }
+    html        { scroll-behavior: smooth; }
   </style>
 </head>
-<body class="bg-slate-50 text-slate-700">
+<body style="background:#faf7f2; color:#374151;">
 
   <!-- 顶部导航栏 -->
-  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200 shadow-sm">
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur border-b shadow-sm" style="border-color:#ede4d3;">
     <div class="max-w-5xl mx-auto px-6 flex items-center justify-between h-16">
-      <span class="text-xl font-bold text-blue-600 tracking-tight">Suri</span>
-      <div class="flex gap-8 text-sm font-medium text-slate-600">
-        <a href="#home"   class="nav-link hover:text-blue-600 transition pb-1">首页</a>
-        <a href="#resume" class="nav-link hover:text-blue-600 transition pb-1">个人简历</a>
-        <a href="#services" class="nav-link hover:text-blue-600 transition pb-1">业务介绍</a>
+      <span class="text-xl font-bold tracking-tight serif" style="color:#1e3a5f;">Suri</span>
+      <div class="flex gap-8 text-sm font-medium" style="color:#4b5563;">
+        <a href="#home"     class="nav-link pb-1 transition hover:text-[#1e3a5f]">首页</a>
+        <a href="#resume"   class="nav-link pb-1 transition hover:text-[#1e3a5f]">个人简历</a>
+        <a href="#services" class="nav-link pb-1 transition hover:text-[#1e3a5f]">业务介绍</a>
       </div>
     </div>
   </nav>
 
   <!-- ① 首页 -->
-  <section id="home" class="min-h-screen flex items-center pt-16 bg-gradient-to-br from-blue-50 via-white to-slate-100">
-    <div class="max-w-5xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center">
+  <section id="home" class="min-h-screen flex flex-col justify-center pt-16" style="background:linear-gradient(135deg,#f5f0e8 0%,#faf7f2 55%,#f0e8db 100%);">
+    <div class="max-w-5xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-16 items-center w-full">
+
       <!-- 文字区 -->
       <div>
-        <p class="text-blue-500 font-semibold text-sm tracking-widest uppercase mb-3">HR × Marketing Expert</p>
-        <h1 class="text-4xl md:text-5xl font-bold text-slate-800 leading-tight mb-6">
-          你好，我是 <span class="text-blue-600">Suri</span>
+        <p class="text-xs font-semibold tracking-[0.22em] uppercase mb-4" style="color:#c49a4a;">
+          HR × Marketing Expert
+        </p>
+        <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-5 serif" style="color:#1e3a5f;">
+          你好，<br>我是 Suri
         </h1>
-        <p class="text-lg text-slate-600 leading-relaxed mb-8">
-          深耕化学行业人力资源领域 <strong class="text-slate-800">8 年</strong>，现转型为
-          <strong class="text-slate-800">HR × 营销跨界专家</strong>。<br><br>
-          凭借扎实的行业背景与对人才、市场的双重洞察，我致力于为企业提供从人力资源管理到品牌营销的全链路专业支持。
+        <div class="w-12 h-0.5 mb-6" style="background:#c49a4a;"></div>
+        <p class="text-base leading-relaxed mb-8" style="color:#4b5563;">
+          深耕化学行业人力资源领域 <strong style="color:#1e3a5f;">8 年</strong>，现转型为
+          <strong style="color:#1e3a5f;">HR × 营销跨界专家</strong>。<br><br>
+          凭借扎实的行业背景与对人才、市场的双重洞察，为企业提供从人力资源管理到品牌营销的全链路专业支持。
         </p>
         <div class="flex gap-4 flex-wrap">
           <a href="#services"
-             class="bg-blue-600 text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-blue-700 transition shadow-md">
+             class="text-white text-sm font-semibold px-6 py-3 transition hover:opacity-90 shadow-md"
+             style="background:#1e3a5f;">
             了解我的服务
           </a>
           <a href="#resume"
-             class="border border-blue-600 text-blue-600 px-6 py-3 rounded-full text-sm font-semibold hover:bg-blue-50 transition">
+             class="text-sm font-semibold px-6 py-3 transition hover:bg-white/50"
+             style="border:1.5px solid #1e3a5f; color:#1e3a5f;">
             查看简历
           </a>
         </div>
       </div>
+
       <!-- 头像卡片 -->
       <div class="flex justify-center">
-        <div class="w-64 h-64 rounded-3xl bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center shadow-2xl">
-          <span class="text-8xl">👩‍💼</span>
+        <div class="relative">
+          <!-- 金色偏移底层 -->
+          <div class="absolute top-4 left-4 w-52 h-64" style="background:#c49a4a; opacity:0.25;"></div>
+          <!-- 主卡 -->
+          <div class="relative w-52 h-64 flex flex-col items-center justify-center" style="background:#1e3a5f;">
+            <div class="text-8xl font-bold serif" style="color:#f5f0e8; letter-spacing:-3px;">S</div>
+            <div class="mt-3 text-xs font-semibold tracking-[0.2em] uppercase" style="color:#c49a4a;">Suri</div>
+            <div class="mt-2 w-8" style="height:1px; background:#c49a4a; opacity:0.7;"></div>
+          </div>
         </div>
       </div>
     </div>
 
     <!-- 标签栏 -->
-    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex gap-3 flex-wrap justify-center px-4">
-      <span class="bg-white border border-blue-100 text-blue-600 text-xs px-4 py-1.5 rounded-full shadow-sm">化学行业</span>
-      <span class="bg-white border border-blue-100 text-blue-600 text-xs px-4 py-1.5 rounded-full shadow-sm">人力资源</span>
-      <span class="bg-white border border-blue-100 text-blue-600 text-xs px-4 py-1.5 rounded-full shadow-sm">企业营销</span>
-      <span class="bg-white border border-blue-100 text-blue-600 text-xs px-4 py-1.5 rounded-full shadow-sm">工会福利</span>
-      <span class="bg-white border border-blue-100 text-blue-600 text-xs px-4 py-1.5 rounded-full shadow-sm">市场调研</span>
+    <div class="pb-12 flex gap-3 flex-wrap justify-center px-4">
+      <span class="text-xs font-medium px-4 py-1.5 tracking-wide" style="border:1px solid #c49a4a; color:#1e3a5f; background:rgba(255,255,255,0.65);">化学行业</span>
+      <span class="text-xs font-medium px-4 py-1.5 tracking-wide" style="border:1px solid #c49a4a; color:#1e3a5f; background:rgba(255,255,255,0.65);">人力资源</span>
+      <span class="text-xs font-medium px-4 py-1.5 tracking-wide" style="border:1px solid #c49a4a; color:#1e3a5f; background:rgba(255,255,255,0.65);">企业营销</span>
+      <span class="text-xs font-medium px-4 py-1.5 tracking-wide" style="border:1px solid #c49a4a; color:#1e3a5f; background:rgba(255,255,255,0.65);">工会福利</span>
+      <span class="text-xs font-medium px-4 py-1.5 tracking-wide" style="border:1px solid #c49a4a; color:#1e3a5f; background:rgba(255,255,255,0.65);">市场调研</span>
     </div>
   </section>
 
   <!-- ② 个人简历 -->
   <section id="resume" class="min-h-screen py-28 bg-white">
     <div class="max-w-4xl mx-auto px-6">
+
+      <!-- 标题 -->
       <div class="text-center mb-16">
-        <p class="text-blue-500 font-semibold text-sm tracking-widest uppercase mb-2">My Journey</p>
-        <h2 class="text-3xl md:text-4xl font-bold text-slate-800">个人简历</h2>
-        <div class="mt-4 w-12 h-1 bg-blue-500 mx-auto rounded-full"></div>
+        <p class="text-xs font-semibold tracking-[0.22em] uppercase mb-3" style="color:#c49a4a;">My Journey</p>
+        <h2 class="text-3xl md:text-4xl font-bold serif" style="color:#1e3a5f;">个人简历</h2>
+        <div class="mt-4 w-12 h-0.5 mx-auto" style="background:#c49a4a;"></div>
       </div>
 
-      <!-- 工作经历 -->
-      <h3 class="text-lg font-bold text-slate-700 mb-8 flex items-center gap-2">
-        <span class="w-8 h-8 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm">💼</span>
-        工作经历
-      </h3>
+      <!-- 工作经历标题 -->
+      <div class="flex items-center gap-4 mb-10">
+        <span class="w-6 h-px flex-shrink-0" style="background:#c49a4a;"></span>
+        <span class="text-xs font-semibold tracking-[0.2em] uppercase" style="color:#1e3a5f;">工作经历</span>
+        <span class="flex-1 h-px" style="background:#ede4d3;"></span>
+      </div>
 
-      <div class="relative border-l-2 border-blue-100 pl-8 space-y-12">
+      <!-- 时间轴 -->
+      <div class="relative pl-10 space-y-12" style="border-left:2px solid #ede4d3;">
 
         <!-- 经历 1 -->
         <div class="relative">
-          <div class="absolute -left-10 top-1 w-4 h-4 bg-blue-500 rounded-full border-2 border-white shadow"></div>
-          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md transition">
-            <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+          <div class="absolute -left-[13px] top-2 w-5 h-5 rounded-full border-2 border-white shadow" style="background:#c49a4a;"></div>
+          <div class="p-6 border transition hover:shadow-lg" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="flex flex-wrap justify-between items-start gap-2 mb-4">
               <div>
-                <h4 class="text-lg font-bold text-slate-800">HR 负责人</h4>
-                <p class="text-blue-600 font-semibold text-sm">Arkema-ArrMaz</p>
+                <h4 class="text-lg font-bold" style="color:#1e3a5f;">HR 负责人</h4>
+                <p class="text-sm font-medium mt-0.5" style="color:#c49a4a;">Arkema-ArrMaz</p>
               </div>
-              <span class="bg-blue-50 text-blue-600 text-xs px-3 py-1 rounded-full font-medium whitespace-nowrap">2016 – 至今</span>
+              <span class="text-xs px-3 py-1 font-medium whitespace-nowrap" style="background:#1e3a5f; color:#f5f0e8;">2016 – 至今</span>
             </div>
-            <ul class="text-sm text-slate-600 space-y-2 leading-relaxed">
-              <li class="flex gap-2"><span class="text-blue-400 mt-0.5">▸</span> 全面负责中国区人力资源战略规划与落地，涵盖招聘、培训、绩效、薪酬及员工关系管理</li>
-              <li class="flex gap-2"><span class="text-blue-400 mt-0.5">▸</span> 主导劳动合规与工会关系建设，推动企业文化落地与组织效能提升</li>
-              <li class="flex gap-2"><span class="text-blue-400 mt-0.5">▸</span> 跨部门协作，支持业务单元在化工行业的本土化运营与人才发展</li>
+            <ul class="text-sm space-y-2 leading-relaxed" style="color:#4b5563;">
+              <li class="flex gap-3"><span class="flex-shrink-0 mt-1.5" style="width:5px; height:5px; border-radius:50%; background:#c49a4a; display:inline-block;"></span>全面负责中国区人力资源战略规划与落地，涵盖招聘、培训、绩效、薪酬及员工关系管理</li>
+              <li class="flex gap-3"><span class="flex-shrink-0 mt-1.5" style="width:5px; height:5px; border-radius:50%; background:#c49a4a; display:inline-block;"></span>主导劳动合规与工会关系建设，推动企业文化落地与组织效能提升</li>
+              <li class="flex gap-3"><span class="flex-shrink-0 mt-1.5" style="width:5px; height:5px; border-radius:50%; background:#c49a4a; display:inline-block;"></span>跨部门协作，支持业务单元在化工行业的本土化运营与人才发展</li>
             </ul>
           </div>
         </div>
 
         <!-- 经历 2 -->
         <div class="relative">
-          <div class="absolute -left-10 top-1 w-4 h-4 bg-blue-300 rounded-full border-2 border-white shadow"></div>
-          <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 hover:shadow-md transition">
-            <div class="flex flex-wrap justify-between items-start gap-2 mb-3">
+          <div class="absolute -left-[13px] top-2 w-5 h-5 rounded-full border-2 border-white shadow" style="background:#1e3a5f;"></div>
+          <div class="p-6 border transition hover:shadow-lg" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="flex flex-wrap justify-between items-start gap-2 mb-4">
               <div>
-                <h4 class="text-lg font-bold text-slate-800">营销业务拓展</h4>
-                <p class="text-blue-600 font-semibold text-sm">Arkema-ArrMaz</p>
+                <h4 class="text-lg font-bold" style="color:#1e3a5f;">营销业务拓展</h4>
+                <p class="text-sm font-medium mt-0.5" style="color:#c49a4a;">Arkema-ArrMaz</p>
               </div>
-              <span class="bg-blue-50 text-blue-600 text-xs px-3 py-1 rounded-full font-medium whitespace-nowrap">2020 – 至今</span>
+              <span class="text-xs px-3 py-1 font-medium whitespace-nowrap" style="background:#1e3a5f; color:#f5f0e8;">2020 – 至今</span>
             </div>
-            <ul class="text-sm text-slate-600 space-y-2 leading-relaxed">
-              <li class="flex gap-2"><span class="text-blue-400 mt-0.5">▸</span> 在 HR 职能基础上延伸至市场营销领域，负责客户关系维护与品牌推广</li>
-              <li class="flex gap-2"><span class="text-blue-400 mt-0.5">▸</span> 主导工会福利采购市场调研，整合供应商资源，提升员工福利满意度</li>
-              <li class="flex gap-2"><span class="text-blue-400 mt-0.5">▸</span> 协助制定区域市场进入策略，推动 B2B 业务发展与行业口碑建设</li>
+            <ul class="text-sm space-y-2 leading-relaxed" style="color:#4b5563;">
+              <li class="flex gap-3"><span class="flex-shrink-0 mt-1.5" style="width:5px; height:5px; border-radius:50%; background:#c49a4a; display:inline-block;"></span>在 HR 职能基础上延伸至市场营销领域，负责客户关系维护与品牌推广</li>
+              <li class="flex gap-3"><span class="flex-shrink-0 mt-1.5" style="width:5px; height:5px; border-radius:50%; background:#c49a4a; display:inline-block;"></span>主导工会福利采购市场调研，整合供应商资源，提升员工福利满意度</li>
+              <li class="flex gap-3"><span class="flex-shrink-0 mt-1.5" style="width:5px; height:5px; border-radius:50%; background:#c49a4a; display:inline-block;"></span>协助制定区域市场进入策略，推动 B2B 业务发展与行业口碑建设</li>
             </ul>
           </div>
         </div>
 
       </div>
 
-      <!-- 技能 -->
+      <!-- 核心技能 -->
       <div class="mt-16">
-        <h3 class="text-lg font-bold text-slate-700 mb-6 flex items-center gap-2">
-          <span class="w-8 h-8 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-sm">⚡</span>
-          核心技能
-        </h3>
+        <div class="flex items-center gap-4 mb-10">
+          <span class="w-6 h-px flex-shrink-0" style="background:#c49a4a;"></span>
+          <span class="text-xs font-semibold tracking-[0.2em] uppercase" style="color:#1e3a5f;">核心技能</span>
+          <span class="flex-1 h-px" style="background:#ede4d3;"></span>
+        </div>
         <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-          <div class="bg-gradient-to-br from-blue-50 to-white border border-blue-100 rounded-xl p-4 text-center">
-            <div class="text-2xl mb-1">🧑‍🤝‍🧑</div>
-            <p class="text-sm font-semibold text-slate-700">人力资源管理</p>
+          <div class="p-5 border transition hover:shadow-md" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="w-8 h-0.5 mb-3" style="background:#c49a4a;"></div>
+            <p class="text-sm font-semibold" style="color:#1e3a5f;">人力资源管理</p>
           </div>
-          <div class="bg-gradient-to-br from-blue-50 to-white border border-blue-100 rounded-xl p-4 text-center">
-            <div class="text-2xl mb-1">📊</div>
-            <p class="text-sm font-semibold text-slate-700">市场调研分析</p>
+          <div class="p-5 border transition hover:shadow-md" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="w-8 h-0.5 mb-3" style="background:#c49a4a;"></div>
+            <p class="text-sm font-semibold" style="color:#1e3a5f;">市场调研分析</p>
           </div>
-          <div class="bg-gradient-to-br from-blue-50 to-white border border-blue-100 rounded-xl p-4 text-center">
-            <div class="text-2xl mb-1">🏭</div>
-            <p class="text-sm font-semibold text-slate-700">化工行业知识</p>
+          <div class="p-5 border transition hover:shadow-md" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="w-8 h-0.5 mb-3" style="background:#c49a4a;"></div>
+            <p class="text-sm font-semibold" style="color:#1e3a5f;">化工行业知识</p>
           </div>
-          <div class="bg-gradient-to-br from-blue-50 to-white border border-blue-100 rounded-xl p-4 text-center">
-            <div class="text-2xl mb-1">🤝</div>
-            <p class="text-sm font-semibold text-slate-700">工会关系管理</p>
+          <div class="p-5 border transition hover:shadow-md" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="w-8 h-0.5 mb-3" style="background:#c49a4a;"></div>
+            <p class="text-sm font-semibold" style="color:#1e3a5f;">工会关系管理</p>
           </div>
-          <div class="bg-gradient-to-br from-blue-50 to-white border border-blue-100 rounded-xl p-4 text-center">
-            <div class="text-2xl mb-1">📣</div>
-            <p class="text-sm font-semibold text-slate-700">品牌营销策划</p>
+          <div class="p-5 border transition hover:shadow-md" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="w-8 h-0.5 mb-3" style="background:#c49a4a;"></div>
+            <p class="text-sm font-semibold" style="color:#1e3a5f;">品牌营销策划</p>
           </div>
-          <div class="bg-gradient-to-br from-blue-50 to-white border border-blue-100 rounded-xl p-4 text-center">
-            <div class="text-2xl mb-1">🌐</div>
-            <p class="text-sm font-semibold text-slate-700">跨文化沟通</p>
+          <div class="p-5 border transition hover:shadow-md" style="background:#faf7f2; border-color:#ede4d3;">
+            <div class="w-8 h-0.5 mb-3" style="background:#c49a4a;"></div>
+            <p class="text-sm font-semibold" style="color:#1e3a5f;">跨文化沟通</p>
           </div>
         </div>
       </div>
@@ -163,83 +201,103 @@
   </section>
 
   <!-- ③ 业务介绍 -->
-  <section id="services" class="min-h-screen py-28 bg-gradient-to-br from-slate-50 to-blue-50">
+  <section id="services" class="min-h-screen py-28" style="background:#f5f0e8;">
     <div class="max-w-5xl mx-auto px-6">
+
+      <!-- 标题 -->
       <div class="text-center mb-16">
-        <p class="text-blue-500 font-semibold text-sm tracking-widest uppercase mb-2">What I Offer</p>
-        <h2 class="text-3xl md:text-4xl font-bold text-slate-800">专业服务</h2>
-        <div class="mt-4 w-12 h-1 bg-blue-500 mx-auto rounded-full"></div>
-        <p class="mt-6 text-slate-500 max-w-xl mx-auto text-sm leading-relaxed">
+        <p class="text-xs font-semibold tracking-[0.22em] uppercase mb-3" style="color:#c49a4a;">What I Offer</p>
+        <h2 class="text-3xl md:text-4xl font-bold serif" style="color:#1e3a5f;">专业服务</h2>
+        <div class="mt-4 w-12 h-0.5 mx-auto" style="background:#c49a4a;"></div>
+        <p class="mt-6 max-w-xl mx-auto text-sm leading-relaxed" style="color:#6b7280;">
           融合 8 年化工行业 HR 实战经验与营销洞察，为企业和个人提供精准、高效的专业支持。
         </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
 
-        <!-- 服务 1 -->
-        <div class="bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-          <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-3xl mb-6">🧩</div>
-          <h3 class="text-lg font-bold text-slate-800 mb-3">人力资源咨询</h3>
-          <p class="text-sm text-slate-500 leading-relaxed mb-4">
+        <!-- 服务 1：HR 咨询 -->
+        <div class="bg-white p-8 border hover:shadow-xl hover:-translate-y-1 transition-all duration-300" style="border-color:#ede4d3;">
+          <div class="w-12 h-12 flex items-center justify-center mb-6" style="background:#1e3a5f;">
+            <!-- 人力资源图标 -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="#f5f0e8" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold mb-3" style="color:#1e3a5f;">人力资源咨询</h3>
+          <p class="text-sm leading-relaxed mb-5" style="color:#6b7280;">
             为企业提供 HR 体系搭建、招聘流程优化、绩效考核设计及劳动合规指导，助力组织效能最大化。
           </p>
-          <ul class="text-xs text-slate-500 space-y-1.5">
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> HR 制度建设与优化</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 招聘策略与人才画像</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 薪酬结构与绩效管理</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 劳动法务与合规咨询</li>
+          <ul class="text-xs space-y-2" style="color:#6b7280;">
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>HR 制度建设与优化</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>招聘策略与人才画像</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>薪酬结构与绩效管理</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>劳动法务与合规咨询</li>
           </ul>
         </div>
 
-        <!-- 服务 2 -->
-        <div class="bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-          <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-3xl mb-6">🎁</div>
-          <h3 class="text-lg font-bold text-slate-800 mb-3">工会福利采购与市场调研</h3>
-          <p class="text-sm text-slate-500 leading-relaxed mb-4">
+        <!-- 服务 2：工会福利 -->
+        <div class="bg-white p-8 border hover:shadow-xl hover:-translate-y-1 transition-all duration-300" style="border-color:#ede4d3;">
+          <div class="w-12 h-12 flex items-center justify-center mb-6" style="background:#1e3a5f;">
+            <!-- 礼品/福利图标 -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="#f5f0e8" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M20 7H4a1 1 0 00-1 1v2a1 1 0 001 1h16a1 1 0 001-1V8a1 1 0 00-1-1zM5 11v8a1 1 0 001 1h12a1 1 0 001-1v-8M9 7V5a3 3 0 016 0v2" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold mb-3" style="color:#1e3a5f;">工会福利采购与市场调研</h3>
+          <p class="text-sm leading-relaxed mb-5" style="color:#6b7280;">
             深入了解员工需求，整合优质供应商资源，提供从调研、方案设计到落地执行的一站式福利采购服务。
           </p>
-          <ul class="text-xs text-slate-500 space-y-1.5">
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 员工福利需求调研</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 供应商筛选与谈判</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 福利方案设计与落地</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 行业福利市场分析报告</li>
+          <ul class="text-xs space-y-2" style="color:#6b7280;">
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>员工福利需求调研</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>供应商筛选与谈判</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>福利方案设计与落地</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>行业福利市场分析报告</li>
           </ul>
         </div>
 
-        <!-- 服务 3 -->
-        <div class="bg-white rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
-          <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center text-3xl mb-6">📣</div>
-          <h3 class="text-lg font-bold text-slate-800 mb-3">企业品牌营销</h3>
-          <p class="text-sm text-slate-500 leading-relaxed mb-4">
+        <!-- 服务 3：品牌营销 -->
+        <div class="bg-white p-8 border hover:shadow-xl hover:-translate-y-1 transition-all duration-300" style="border-color:#ede4d3;">
+          <div class="w-12 h-12 flex items-center justify-center mb-6" style="background:#1e3a5f;">
+            <!-- 营销/图表图标 -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="#f5f0e8" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold mb-3" style="color:#1e3a5f;">企业品牌营销</h3>
+          <p class="text-sm leading-relaxed mb-5" style="color:#6b7280;">
             结合行业资源与 B2B 市场经验，协助企业打造雇主品牌、拓展市场影响力，实现品牌与业绩双增长。
           </p>
-          <ul class="text-xs text-slate-500 space-y-1.5">
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 雇主品牌策划与传播</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> B2B 市场拓展策略</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 行业活动策划与执行</li>
-            <li class="flex gap-2 items-center"><span class="text-blue-400">✓</span> 内容营销与渠道推广</li>
+          <ul class="text-xs space-y-2" style="color:#6b7280;">
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>雇主品牌策划与传播</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>B2B 市场拓展策略</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>行业活动策划与执行</li>
+            <li class="flex gap-2 items-start"><span class="flex-shrink-0 mt-1" style="width:4px;height:4px;border-radius:50%;background:#c49a4a;display:inline-block;"></span>内容营销与渠道推广</li>
           </ul>
         </div>
       </div>
 
-      <!-- CTA -->
-      <div class="mt-20 bg-gradient-to-r from-blue-600 to-blue-500 rounded-3xl p-10 text-center shadow-xl">
-        <h3 class="text-2xl font-bold text-white mb-3">准备好开始合作了吗？</h3>
-        <p class="text-blue-100 text-sm mb-6">无论是 HR 体系建设、福利采购还是品牌营销，欢迎随时与我联系。</p>
+      <!-- CTA 区块 -->
+      <div class="mt-20 p-10 text-center" style="background:#1e3a5f;">
+        <p class="text-xs font-semibold tracking-[0.22em] uppercase mb-4" style="color:#c49a4a;">Let's Work Together</p>
+        <h3 class="text-2xl font-bold text-white mb-3 serif">准备好开始合作了吗？</h3>
+        <p class="text-sm mb-8" style="color:#94afc7;">无论是 HR 体系建设、福利采购还是品牌营销，欢迎随时与我联系。</p>
         <a href="mailto:suri@example.com"
-           class="inline-block bg-white text-blue-600 font-semibold px-8 py-3 rounded-full text-sm hover:bg-blue-50 transition shadow-md">
+           class="inline-block text-sm font-semibold px-8 py-3 transition hover:opacity-90"
+           style="background:#c49a4a; color:#1e3a5f;">
           联系 Suri →
         </a>
       </div>
+
     </div>
   </section>
 
   <!-- 页脚 -->
-  <footer class="bg-slate-800 text-slate-400 text-center py-8 text-sm">
+  <footer class="py-8 text-center text-sm" style="background:#162d4a; color:#8ea8c3;">
     <p>&copy; 2026 Suri · HR × 营销跨界专家</p>
   </footer>
 
-  <!-- 导航高亮脚本 -->
+  <!-- 导航高亮 -->
   <script>
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-link');
